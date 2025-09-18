@@ -1,0 +1,36 @@
+.imagens {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      border-radius: 8px; 
+      display: block;
+    }
+
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: x-large;
+    color: rgb(160, 144, 3);
+}
+
+header{
+    background-color:rgb(240, 177, 5);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    font-size: x-large;
+    height: 10vh;
+    align-items: center;
+}
+
+body{
+    background-color: rgb(255, 255, 255);
+}
+
+footer{
+    background-color:rgb(240, 177, 5);
+    display: flex;
+    justify-content: center;
+    font-style: italic;
+    color: black;
+}
+
